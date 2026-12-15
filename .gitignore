@@ -1,0 +1,11 @@
+# Python environments and caches
+.venv/
+__pycache__/
+*.py[cod]
+
+# macOS
+.DS_Store
+
+# Editor and local configuration
+.vscode/
+.idea/
