@@ -9,4 +9,7 @@ __pycache__/
 # Editor and local configuration
 .vscode/
 .idea/
-.VIVA_PREPARATION/
+
+# Viva preparation
+VIVA_PREPARATION.md
+
